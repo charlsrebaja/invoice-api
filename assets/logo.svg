@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background rectangle -->
+  <rect width="40" height="40" rx="8" fill="#4F46E5"/>
+  
+  <!-- Document icon -->
+  <path d="M12 10C12 9.44772 12.4477 9 13 9H21.5858C21.851 9 22.1054 9.10536 22.2929 9.29289L27.7071 14.7071C27.8946 14.8946 28 15.149 28 15.4142V30C28 30.5523 27.5523 31 27 31H13C12.4477 31 12 30.5523 12 30V10Z" fill="white"/>
+  
+  <!-- Lines in document -->
+  <path d="M16 16H24" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 20H24" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 24H20" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Folded corner -->
+  <path d="M21 9V15H27" stroke="#4F46E5" stroke-width="2"/>
+  
+  <!-- Text -->
+  <text x="45" y="25" font-family="Arial, sans-serif" font-weight="bold" font-size="16" fill="#4F46E5">INVOICE</text>
+</svg>
